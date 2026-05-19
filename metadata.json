@@ -1,0 +1,10 @@
+{
+  "name": "Step Crosser",
+  "description": "An endless running Crossy Road arcade game powered by your step counts, featuring multiple unlockable characters, custom map environments, and an interactive pedometer converter.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
